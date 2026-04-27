@@ -100,7 +100,7 @@ fun ScaffoldMenu() {
                     modifier = Modifier
                         .fillMaxWidth(),
                     textAlign = TextAlign.Center,
-                    text = "Este es el pie de pagina",
+                    text = "Las mejores pupuserias de la zona, ordene aqui",
                 )
             }
         },
