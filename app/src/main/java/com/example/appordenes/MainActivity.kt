@@ -52,19 +52,14 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
+
 @Composable
 fun Orden(){
     Column(
         modifier = Modifier.fillMaxSize(),
         verticalArrangement = Arrangement.Center
     ) {
+        Text("Aqui se mostraria toda la orden si se tuviera")
         Spacer(modifier = Modifier.height(8.dp))
     }}
 
@@ -123,7 +118,8 @@ fun ScaffoldMenu() {
                         .size(width = 240.dp, height = 100.dp)){
                     Text(
                         modifier = Modifier.padding(8.dp),
-                        text = "Pupusa de frijol con queso")
+                        text = "Pupusa de frijol con queso"),
+
                 }
                 Spacer(modifier = Modifier.height(16.dp))
 
@@ -161,6 +157,18 @@ fun ScaffoldMenu() {
                     Text(
                         modifier = Modifier.padding(8.dp),
                         text = "Pupusa de revuelta")
+
+                }
+                Spacer(modifier = Modifier.height(16.dp))
+
+                Card(colors = CardDefaults.cardColors(
+                    containerColor = MaterialTheme.colorScheme.primary,
+                ),
+                    modifier = Modifier
+                        .size(width = 240.dp, height = 100.dp)){
+                    Text(
+                        modifier = Modifier.padding(8.dp),
+                        text = "Pupusa de piña")
 
                 }
             }
